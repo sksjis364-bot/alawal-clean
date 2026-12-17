@@ -5,17 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>شركة ركن الدقة | خدمات تنظيف وتعقيم شاملة</title>
 
-  <!-- Google tag (gtag.js) - استبدل AW-XXXXXXXXXX بمعرّف حسابك -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+  <!-- كود التتبع الخاص بحسابك (AW-16780900162) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=AW-16780900162"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    gtag('config', 'AW-16780900162');
 
-    gtag('config', 'AW-XXXXXXXXXX');
-
-    // استبدل WHATSAPP_LABEL و CALL_LABEL بقيم التحويل الخاصة بكل إجراء إحالة من Google Ads
-    function trackConversionAndOpen(url, sendToLabel) {
+    function trackConversionAndOpen(url) {
       var opened = false;
       var go = function() {
         if (!opened) {
@@ -24,9 +22,9 @@
         }
       };
 
-      if (typeof gtag === 'function' && sendToLabel && !sendToLabel.startsWith('AW-XXXXXXXXXX/')) {
+      if (typeof gtag === 'function') {
         gtag('event', 'conversion', {
-          'send_to': sendToLabel,
+          'send_to': 'AW-16780900162',
           'event_callback': go
         });
         setTimeout(go, 800);
@@ -95,7 +93,7 @@
         شركة ركن الدقة
         <small>خدمات نظافة وتعقيم متكاملة</small>
       </div>
-      <a href="tel:0501459127" onclick="return trackConversionAndOpen('tel:0501459127', 'AW-XXXXXXXXXX/CALL_LABEL');" class="btn btn-primary">اتصل الآن ☎</a>
+      <a href="tel:0501459127" onclick="return trackConversionAndOpen('tel:0501459127');" class="btn btn-primary">اتصل الآن ☎</a>
     </div>
   </header>
 
@@ -106,8 +104,8 @@
       <h1>نظافة مثالية <br><span>مع شركة ركن الدقة</span></h1>
       <p>نقدم أفضل خدمات تنظيف الشقق، المنازل، الفلل، المجالس، الستائر، السجاد، والخزانات بأحدث أجهزة البخار والمضخات ومواد تعقيم آمنة ومضمونة 100%.</p>
       <div class="cta-group">
-        <a href="https://wa.me/966501459127?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%88%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D9%88%D8%AA%D8%B9%D9%82%D9%8A%D9%85%20%D9%85%D9%86%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B1%D9%83%D9%86%20%D8%A7%D9%84%D8%AF%D9%82%D8%A9." onclick="return trackConversionAndOpen(this.href, 'AW-XXXXXXXXXX/WHATSAPP_LABEL');" class="btn btn-whatsapp">تواصل واتساب 💬</a>
-        <a href="tel:0501459127" onclick="return trackConversionAndOpen('tel:0501459127', 'AW-XXXXXXXXXX/CALL_LABEL');" class="btn btn-primary">اتصال مباشر ☎</a>
+        <a href="https://wa.me/966501459127?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%88%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D9%88%D8%AA%D8%B9%D9%82%D9%8A%D9%85%20%D9%85%D9%86%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B1%D9%83%D9%86%20%D8%A7%D9%84%D8%AF%D9%82%D8%A9." onclick="return trackConversionAndOpen(this.href);" class="btn btn-whatsapp">تواصل واتساب 💬</a>
+        <a href="tel:0501459127" onclick="return trackConversionAndOpen('tel:0501459127');" class="btn btn-primary">اتصال مباشر ☎</a>
       </div>
     </section>
 
@@ -206,15 +204,4 @@
 
   <!-- أزرار الاتصال العائمة -->
   <div class="floating-bar">
-    <a href="https://wa.me/966501459127?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%88%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D9%88%D8%AA%D8%B9%D9%82%D9%8A%D9%85%20%D9%85%D9%86%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B1%D9%83%D9%86%20%D8%A7%D9%84%D8%AF%D9%82%D8%A9." onclick="return trackConversionAndOpen(this.href, 'AW-XXXXXXXXXX/WHATSAPP_LABEL');" class="floating-btn" style="background-color: #25d366;" title="واتساب">💬</a>
-    <a href="tel:0501459127" onclick="return trackConversionAndOpen('tel:0501459127', 'AW-XXXXXXXXXX/CALL_LABEL');" class="floating-btn" style="background-color: var(--primary);" title="اتصال">📞</a>
-  </div>
-
-  <!-- التذييل -->
-  <footer>
-    <div class="container">
-      <p>© جميع الحقوق محفوظة لـ <strong>شركة ركن الدقة</strong></p>
-    </div>
-  </footer>
-</body>
-</html>
+    <a href="
